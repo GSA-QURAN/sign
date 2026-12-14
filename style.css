@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4285f4, #9b72cb, #d96570, #f9ab00);
+  background-size: 300% 300%;
+  animation: moveBg 10s ease infinite;
+  padding: 20px;
+}
+
+@keyframes moveBg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.form {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 30px;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.form h1 {
+  font-size: 26px;
+  color: #1f1f1f;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.form h1::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #4285f4, #ea4335, #fbbc05, #34a853);
+  border-radius: 10px;
+  margin: 10px auto 0;
+}
+
+.form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  background: #f8f9fa;
+  text-align: right;
+}
+
+.form input:focus {
+  border-color: #4285f4;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(66, 133, 244, 0.15);
+  transform: translateY(-1px);
+}
+
+.form input::placeholder {
+  color: #9aa0a6;
+}
+
+#btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #4285f4, #7b61ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 5px;
+}
+
+#btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(66, 133, 244, 0.4);
+}
+
+#btn:active {
+  transform: scale(0.98);
+}
+
+#mbg {
+  margin-top: 15px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3
